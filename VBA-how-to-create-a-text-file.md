@@ -1,3 +1,4 @@
+<script src="https://gist.github.com/dingdalei/245b3b1c8e97bb002eae783c61147af0.js"></script>
 ```VBA
 Sub CreateTextFile()
  Dim fs As Object
