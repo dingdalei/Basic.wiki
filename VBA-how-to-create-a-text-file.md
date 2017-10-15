@@ -17,5 +17,6 @@ Sub CreateTextFile()
    stream.Close
   End If
  On Error GoTo 0
+
 End Sub
 ```
