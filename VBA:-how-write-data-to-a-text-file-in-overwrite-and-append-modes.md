@@ -31,7 +31,11 @@ The next line prints the data in cell A1 to the first line of the text file:
 Write #1, Cells(1, 1)
 ```
 
-The content of cell A1 can be seen below:
+The last line of code closes the file that has the reference #1:
+```VBA
+Close #1
+```
+Had we chosen another number when opening the file, we would have had to choose the same number here when closing it. 
 
 [Reference](http://software-solutions-online.com/vba-excel-writing-to-a-text-file/)
 
