@@ -27,3 +27,5 @@ The CreateTextFile function takes 3 arguments.
 As we have specified overwritten as false, an error will be thrown if the file already exists (Error number 58). So, we are using error handling to check for this condition.
 
 We can use the Write and WriteLine function to write to the file. As you can guess, the WriteLine function will take the cursor to the next line, while the Write function will not.
+
+[Reference from](http://software-solutions-online.com/vba-excel-writing-to-a-text-file/)
