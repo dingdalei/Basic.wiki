@@ -1,5 +1,27 @@
+<script src="https://gist.github.com/lukester/075a5ac61322296f1516.js"></script>
+
+<script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script>
+<code data-gist-id="641b6397fe17fdf09af864a2463a8cd7"></code>
+
+***
+
+bar
+<code data-gist-id="5457668" data-gist-highlight-line="1,3,5"></code>
+baz
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum quis orci malesuada, dictum mi eu, pulvinar erat. Vestibulum euismod arcu a metus fringilla dignissim.blah
+view raw
+
+<code data-gist-id="641b6397fe17fdf09af864a2463a8cd7" data-gist-file="example-file2.html"></code>
+<code data-gist-id="641b6397fe17fdf09af864a2463a8cd7"></code>
+<code data-gist-id="3d7d86860ac918fc7c6d8b36ca57592a" gist-enable-cache="true"></code>
+
+bar
+<code data-gist-id="641b6397fe17fdf09af864a2463a8cd7" data-gist-line="2-4"></code>
+baz
 
 {% gist 641b6397fe17fdf09af864a2463a8cd7 gist.md %}
+
+<code data-gist-id="641b6397fe17fdf09af864a2463a8cd7"></code>
 
 <script src="https://gist.github.com/dingdalei/641b6397fe17fdf09af864a2463a8cd7.js"></script>
 
