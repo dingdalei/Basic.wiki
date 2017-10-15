@@ -1,6 +1,4 @@
-<ls>
-<script src="https://gist.github.com/dingdalei/245b3b1c8e97bb002eae783c61147af0.js"></script>
-</ls>
+<script src="https://gist.github.com/dingdalei/9e7b0d3000881ad482a67c3d2ff7569c.js"></script>
 
 ```VBA
 Sub CreateTextFile()
