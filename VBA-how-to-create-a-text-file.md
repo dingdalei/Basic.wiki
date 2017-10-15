@@ -3,6 +3,7 @@
 </div>
 
 ```VBA
+<script src="https://gist.github.com/dingdalei/9e7b0d3000881ad482a67c3d2ff7569c.js"></script>
 Sub CreateTextFile()
  Dim fs As Object
  Dim stream As Object
