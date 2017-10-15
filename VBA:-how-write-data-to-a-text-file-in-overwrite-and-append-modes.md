@@ -36,6 +36,12 @@ The last line of code closes the file that has the reference #1:
 Close #1
 ```
 Had we chosen another number when opening the file, we would have had to choose the same number here when closing it. 
+Always remember to close the file at the end of your code. Closing the file does the following:
+
+* Saves the data written to the file.
+* Allows other programs to modify the file.
+* If the file is not closed, you will not be able to reopen it using another number index.
+
 
 [Reference](http://software-solutions-online.com/vba-excel-writing-to-a-text-file/)
 
