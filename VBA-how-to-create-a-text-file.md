@@ -1,7 +1,7 @@
 
 {% gist 641b6397fe17fdf09af864a2463a8cd7 gist.md %}
 
-<script src="https://gist.github.com/platinhom/319495d57c7923106414.js"></script> (这是个私有库哦~私有库也能通过网络地址分享)
+<script src="https://gist.github.com/dingdalei/641b6397fe17fdf09af864a2463a8cd7.js"></script>
 
 The CreateTextFile function takes 3 arguments.
 
