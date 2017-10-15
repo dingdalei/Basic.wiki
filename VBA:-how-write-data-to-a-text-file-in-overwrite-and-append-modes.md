@@ -1,6 +1,6 @@
 * [Example 1, Write One Line of Data to Text File](https://github.com/dingdalei/Basic/wiki/Example-1,-Write-One-Line-of-Data-to-Text-File:)
-* [Example 2, Write Multiple Lines of Data to Text File](https://github.com/dingdalei/Basic/wiki/Example-1,-Write-One-Line-of-Data-to-Text-File:)
-* [Example 1, Write One Line of Data to Text File](https://github.com/dingdalei/Basic/wiki/Example-1,-Write-One-Line-of-Data-to-Text-File:)
+* [Example 2, Write Multiple Lines of Data to Text File](https://github.com/dingdalei/Basic/wiki/Example-2,-Write-Multiple-Lines-of-Data-to-Text-File)
+* [Example 3, Write One Line of Data to Text File](https://github.com/dingdalei/Basic/wiki/Example-1,-Write-One-Line-of-Data-to-Text-File:)
 
 
 
