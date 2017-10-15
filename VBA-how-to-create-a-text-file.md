@@ -1,27 +1,8 @@
-{% gist 9e7b0d3000881ad482a67c3d2ff7569c %}
 
-```VBA
-<script src="https://gist.github.com/dingdalei/9e7b0d3000881ad482a67c3d2ff7569c.js"></script>
-Sub CreateTextFile()
- Dim fs As Object
- Dim stream As Object
+{% gist 641b6397fe17fdf09af864a2463a8cd7 gist.md %}
 
- Set fs = CreateObject("Scripting.FileSystemObject")
+<script src="https://gist.github.com/platinhom/319495d57c7923106414.js"></script> (这是个私有库哦~私有库也能通过网络地址分享)
 
- On Error GoTo fileexists
-  Set stream = fs.CreateTextFile("e:\TextFile.txt", False, True)
-  fileexists:
-  If Err.Number = 58 Then
-    MsgBox "File already Exists"
-    'Your code here 
-  Else
-   stream.Write ("No new line character inserted")
-   stream.WriteLine ("This will take the cursor to next line.")
-   stream.Close
-  End If
- On Error GoTo 0
-End Sub
-```
 The CreateTextFile function takes 3 arguments.
 
 1. First is the name of the file along with the complete path
