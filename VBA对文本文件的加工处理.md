@@ -1,2 +1,2 @@
-* [使用VBA创建文本文件](https://github.com/dingdalei/Basic/wiki/VBA-how-to-create-a-text-file) 
-* [使用VBA进行文本文件写入](https://github.com/dingdalei/Basic/wiki/VBA:-how-write-data-to-a-text-file-in-overwrite-and-append-modes)
+* [创建文本文件](https://github.com/dingdalei/Basic/wiki/VBA-how-to-create-a-text-file) 
+* [进行文本文件写入](https://github.com/dingdalei/Basic/wiki/VBA:-how-write-data-to-a-text-file-in-overwrite-and-append-modes)
