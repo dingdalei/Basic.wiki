@@ -19,3 +19,11 @@ Sub CreateTextFile()
  On Error GoTo 0
 End Sub
 ```
+The CreateTextFile function takes 3 arguments.
+
+1. First is the name of the file along with the complete path
+1. Overwrite – Second (optional) argument indicates if an existing file can be overwritten. The value is True if the file can be overwritten; False if it can’t be overwritten. Default is false
+1. Unicode – Third (optional) argument indicates whether the file is created as a Unicode or ASCII file. The value is True if the file is created as a Unicode file; False if it’s created as an ASCII file. Default is ASCII.
+As we have specified overwritten as false, an error will be thrown if the file already exists (Error number 58). So, we are using error handling to check for this condition.
+
+We can use the Write and WriteLine function to write to the file. As you can guess, the WriteLine function will take the cursor to the next line, while the Write function will not.
