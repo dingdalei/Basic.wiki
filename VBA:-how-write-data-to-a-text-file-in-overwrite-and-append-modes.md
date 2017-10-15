@@ -1,0 +1,1 @@
+how write data to a text file in overwrite and append modes
