@@ -30,4 +30,4 @@ We can use the Write and WriteLine function to write to the file. As you can gue
 
 [Reference](http://software-solutions-online.com/vba-excel-writing-to-a-text-file/)
 
-[Back](https://github.com/dingdalei/Basic/wiki/%E6%96%87%E4%BB%B6%E5%8A%A0%E5%B7%A5%E4%B8%8E%E5%A4%84%E7%90%86)
+[Back](https://github.com/dingdalei/Basic/wiki/VBA%E5%AF%B9%E6%96%87%E6%9C%AC%E6%96%87%E4%BB%B6%E7%9A%84%E5%8A%A0%E5%B7%A5%E5%A4%84%E7%90%86)
