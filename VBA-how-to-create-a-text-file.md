@@ -28,6 +28,3 @@ As we have specified overwritten as false, an error will be thrown if the file a
 
 We can use the Write and WriteLine function to write to the file. As you can guess, the WriteLine function will take the cursor to the next line, while the Write function will not.
 
-[Reference](http://software-solutions-online.com/vba-excel-writing-to-a-text-file/)
-
-[Back](https://github.com/dingdalei/Basic/wiki/%E6%96%87%E4%BB%B6%E5%8A%A0%E5%B7%A5%E4%B8%8E%E5%A4%84%E7%90%86)
