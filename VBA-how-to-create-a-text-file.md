@@ -1,4 +1,6 @@
+<script src="
 https://gist.github.com/dingdalei/ca4013b5194de32a56caee58be933abe
+.js"></script>
 
 {% gist ca4013b5194de32a56caee58be933abe gist.md %}
 <script src="https://gist.github.com/dingdalei/ca4013b5194de32a56caee58be933abe.js"></script>
