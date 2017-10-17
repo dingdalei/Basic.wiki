@@ -1,6 +1,13 @@
-<script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script>
+https://gist.github.com/dingdalei/ca4013b5194de32a56caee58be933abe
 
-https://gist.github.com/9e7b0d3000881ad482a67c3d2ff7569c.git.pibb
+{% gist ca4013b5194de32a56caee58be933abe gist.md %}
+<script src="https://gist.github.com/dingdalei/ca4013b5194de32a56caee58be933abe.js"></script>
+
+<gist>4964230</gist>
+
+<pre><script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script></pre>
+
+https://gist.github.com/dingdalei/ca4013b5194de32a56caee58be933abe.pibb
 
 <script src="https://gist.github.com/lukester/075a5ac61322296f1516.js"></script>
 
